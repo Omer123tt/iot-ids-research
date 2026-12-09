@@ -12,7 +12,7 @@ This project extends the [Springer paper](../paper-bot-iot/) to a harder dataset
 
 ## Code status
 
-The original experiment notebooks were lost. A clean re-implementation is planned and will be added here. There is no code in this folder yet, and nothing here claims results from code that was not run.
+The code is not published yet. A clean re-implementation is planned and will be added here. There is no code in this folder yet, and nothing here claims results from code that was not run.
 
 ## Workflow
 
@@ -136,7 +136,7 @@ t-SNE (qualitative only): the 15 selected features keep a clearer class structur
 ## Honest reading
 
 - Macro F1 is about 41%: the model is strong on the large classes (benign, big floods) and weak on many small attack types. Accuracy and weighted F1 look good because the large classes dominate.
-- Macro F1 fell after rebalancing. The rebalanced test set exposes harder distinctions between attack classes, and rebalancing alone does not fix minority classes.
+- Macro F1 fell after rebalancing. The report's reading: the rebalanced test set exposes harder distinctions between attack classes. It also means rebalancing alone does not fix minority classes.
 - Logistic Regression is by far the fastest at inference (0.07 s vs 1.26 s on the same test set), so the CNN buys accuracy with speed.
 
 ## Next steps

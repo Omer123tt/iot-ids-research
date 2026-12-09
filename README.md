@@ -17,7 +17,7 @@ The B.Tech project **extends** the paper: same goal, a harder and more recent da
 
 ## Code status
 
-The original experiment notebooks were lost, so this repository does not contain code yet. A clean re-implementation is planned. Until then, this repository documents the methods and the reported results. It does not include any code that was not actually run for these results.
+The paper's original experiment notebooks were lost, and the B.Tech project's code is not published yet, so this repository does not contain code yet. A clean re-implementation is planned. Until then, this repository documents the methods and the reported results. It does not include any code that was not actually run for these results.
 
 No datasets are included. Both are public:
 
